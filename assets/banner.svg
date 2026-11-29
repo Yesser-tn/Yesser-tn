@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Yesser, full-stack student, from Tunis to Gabès">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0b2a45"/><stop offset="1" stop-color="#0f4a36"/></linearGradient>
+    <linearGradient id="ln" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5cb8ff"/><stop offset="1" stop-color="#5fe0a0"/></linearGradient>
+    <pattern id="d" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.300" fill="#fff" opacity=".09"/></pattern>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif}
+    .r{stroke-dasharray:9 11;animation:f 1.600s linear infinite}
+    .p{transform-box:fill-box;transform-origin:center;animation:p 2.400s ease-out infinite}
+    .b{animation:b 1.100s steps(1) infinite}
+    @keyframes f{to{stroke-dashoffset:-20}}
+    @keyframes p{from{transform:scale(.6);opacity:.7}to{transform:scale(2.200);opacity:0}}
+    @keyframes b{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.r,.p,.b{animation:none}}
+  </style>
+  <rect width="1200" height="340" rx="20" fill="url(#bg)"/><rect width="1200" height="340" rx="20" fill="url(#d)"/>
+  <text x="70" y="104" font-size="26" fill="#9fd8c0">Hi, I'm</text>
+  <text x="66" y="184" font-size="88" font-weight="800" fill="#fff" letter-spacing="-2">Yesser</text>
+  <text x="70" y="236" font-size="27" fill="#dcebf5">Software student building useful things</text>
+  <text x="70" y="284" font-size="20" fill="#9fd8c0" style="font-family:Consolas,Menlo,monospace">Java · Spring Boot · Angular · C#<tspan class="b" fill="#5fe0a0"> ▍</tspan></text>
+  <path class="r" d="M860 88C980 70 1010 150 930 178S880 262 1020 258" fill="none" stroke="url(#ln)" stroke-width="5" stroke-linecap="round"/>
+  <circle class="p" cx="860" cy="88" r="13" fill="#5cb8ff"/><circle cx="860" cy="88" r="10" fill="#5cb8ff" stroke="#fff" stroke-width="4"/>
+  <circle class="p" cx="1020" cy="258" r="13" fill="#5fe0a0"/><circle cx="1020" cy="258" r="10" fill="#5fe0a0" stroke="#fff" stroke-width="4"/>
+  <text x="836" y="80" font-size="23" font-weight="700" fill="#fff" text-anchor="end">Tunis</text><text x="836" y="106" font-size="17" fill="#a9c8de" text-anchor="end">where I live</text>
+  <text x="1046" y="252" font-size="23" font-weight="700" fill="#fff">Gabès</text><text x="1046" y="278" font-size="17" fill="#a9c8de">where I study</text>
+</svg>

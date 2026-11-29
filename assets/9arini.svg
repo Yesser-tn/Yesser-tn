@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 306 278" role="img" aria-label="9arini: find your study partner">
+<rect width="306" height="278" fill="#1c2340"/><g transform="translate(153.0 139.0) scale(0.695)" text-anchor="middle" font-family="Segoe UI,system-ui,Helvetica,Arial,sans-serif">
+<path d="M-150 -60L0 -125L150 -60" fill="none" stroke="#7f8fd8" stroke-width="4" stroke-dasharray="8 9"/>
+<circle cx="-150" cy="-60" r="28" fill="#6c7fe0"/><circle cx="150" cy="-60" r="28" fill="#e39a5b"/><circle cx="0" cy="-125" r="28" fill="#58b98f"/>
+<text y="50" font-size="72" font-weight="800" fill="#fff">9arini</text><text y="100" font-size="25" fill="#b9c2ee">Find your study partner</text></g></svg>
